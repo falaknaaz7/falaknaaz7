@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm FALAK NAAZ
 
-<!--
-**falaknaaz7/falaknaaz7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd-year B.Tech CSE student specializing in **Data Science and Artificial Intelligence**.  
+💡 Passionate about learning, building, and exploring how data and AI can create real impact.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Currently Learning
+- Python  
+- SQL  
+- HTML  
+---
+### 💻 Projects
+- [Portfolio](https://github.com/falaknaaz7/portfolio) – Personal website showcasing my work and skills  
+- [Attendance System](https://github.com/falaknaaz7/attendance-system) – Simple system for managing student attendance  
+
+---
+### 🌱 Interests
+Data analytics, machine learning, and intelligent systems.
+
